@@ -1,0 +1,219 @@
+[
+ {
+  "time": "2026-12-08 15:36",
+  "complete": 2,
+  "failed": 39,
+  "review": [
+   "醫療機構燒燙傷病人感染管制措施指引",
+   "醫療機構感染管制手冊彙編",
+   "醫療事機構照護狂犬病例之感染管制指引"
+  ],
+  "events": [
+   [
+    "醫療機構因應立百病毒感染症感染管制建議 #1",
+    "unavailable",
+    "Not PDF"
+   ],
+   [
+    "醫療機構因應M痘感染管制措施指引 #1",
+    "unavailable",
+    "Not PDF"
+   ],
+   [
+    "醫療機構環境清潔消毒感染管制措施指引 #1",
+    "unavailable",
+    "Not PDF"
+   ],
+   [
+    "發熱伴血小板減少綜合症感染管制措施指引 #1",
+    "unavailable",
+    "Not PDF"
+   ],
+   [
+    "醫療(事)機構隔離措施建議 #1",
+    "unavailable",
+    "Not PDF"
+   ],
+   [
+    "醫療照護機構季節性流感感染管制措施指引 #1",
+    "unavailable",
+    "Not PDF"
+   ],
+   [
+    "醫療照護機構季節性流感感染管制措施指引 #2",
+    "unavailable",
+    "Not PDF"
+   ],
+   [
+    "醫療照護工作人員預防接種建議 #1",
+    "unavailable",
+    "Not PDF"
+   ],
+   [
+    "精神醫療機構感染管制措施指引 #1",
+    "unavailable",
+    "Not PDF"
+   ],
+   [
+    "醫療機構新生兒與嬰兒照護單位感染管制措施指引 #1",
+    "unavailable",
+    "Not PDF"
+   ],
+   [
+    "侵入性醫療感染管制作業建議 #1",
+    "unavailable",
+    "Not PDF"
+   ],
+   [
+    "侵入性醫療感染管制作業建議 #2",
+    "unavailable",
+    "Not PDF"
+   ],
+   [
+    "新版醫療照護相關感染監測定義 #1",
+    "unavailable",
+    "Not PDF"
+   ],
+   [
+    "門診感染管制措施指引 #1",
+    "unavailable",
+    "Not PDF"
+   ],
+   [
+    "環境清潔品質管理工具 #1",
+    "unavailable",
+    "Not PDF"
+   ],
+   [
+    "醫療機構血液透析感染管制措施指引 #1",
+    "new",
+    "e9096e29c1505714103dcdaa17943214646eaff4d715058114b9a512e290bff9"
+   ],
+   [
+    "醫療機構因應新型A型流感感染管制措施指引 #1",
+    "unavailable",
+    "Not PDF"
+   ],
+   [
+    "醫療機構因應新型A型流感感染管制措施指引 #2",
+    "unavailable",
+    "Not PDF"
+   ],
+   [
+    "醫療機構因應新型A型流感感染管制措施指引 #3",
+    "unavailable",
+    "Not PDF"
+   ],
+   [
+    "醫療機構燒燙傷病人感染管制措施指引 #1",
+    "new",
+    "815eebce97668f8ad42c3cf52c249f9dc9c6b72639f6de1c348b2d02503385af"
+   ],
+   [
+    "中東呼吸症候群冠狀病毒感染症之感染管制指引 #1",
+    "unavailable",
+    "Not PDF"
+   ],
+   [
+    "中東呼吸症候群冠狀病毒感染症之感染管制指引 #2",
+    "unavailable",
+    "Not PDF"
+   ],
+   [
+    "中東呼吸症候群冠狀病毒感染症之感染管制指引 #3",
+    "unavailable",
+    "Not PDF"
+   ],
+   [
+    "牙科感染管制措施指引 #1",
+    "unavailable",
+    "Not PDF"
+   ],
+   [
+    "醫療機構因應伊波拉病毒感染及馬堡病毒出血熱之感染管制措施 #1",
+    "unavailable",
+    "Not PDF"
+   ],
+   [
+    "醫療機構因應疥瘡感染管制措施指引 #1",
+    "unavailable",
+    "Not PDF"
+   ],
+   [
+    "醫療機構因應疥瘡感染管制措施指引 #2",
+    "unavailable",
+    "Not PDF"
+   ],
+   [
+    "醫療機構感染管制手冊彙編 #1",
+    "unavailable",
+    "Review empty, scanned or corrupt pages"
+   ],
+   [
+    "醫療事機構照護狂犬病例之感染管制指引 #1",
+    "unavailable",
+    "Not PDF"
+   ],
+   [
+    "個人防護裝備使用建議 #1",
+    "unavailable",
+    "Not PDF"
+   ],
+   [
+    "個人防護裝備使用建議 #2",
+    "unavailable",
+    "Not PDF"
+   ],
+   [
+    "扎傷及血液體液暴觸之感染控制措施指引 #1",
+    "unavailable",
+    "Not PDF"
+   ],
+   [
+    "因應諾羅病毒(Norovirus)感染管制措施指引專區 #1",
+    "unavailable",
+    "Not PDF"
+   ],
+   [
+    "醫院退伍軍人菌環境檢測作業及其相關因應措施指引 #1",
+    "unavailable",
+    "HTTPSConnectionPool(host='wwwap.cdc.gov.tw', port=443): Max retries exceeded with url: /Uploads/f1d40ab9-b72d-4e8e-9f70-2f149773b9d2.pdf (Caused by ConnectTimeo"
+   ],
+   [
+    "滅菌監測之感染控制措施指引 #1",
+    "unavailable",
+    "Not PDF"
+   ],
+   [
+    "接觸傳染防護措施(Contact Precaution) #1",
+    "unavailable",
+    "Not PDF"
+   ],
+   [
+    "空氣傳染防護措施(Airborne Precaution) #1",
+    "unavailable",
+    "Not PDF"
+   ],
+   [
+    "飛沫傳染防護措施(Droplet Precaution) #1",
+    "unavailable",
+    "Not PDF"
+   ],
+   [
+    "標準防護措施(Standard Precaution) #1",
+    "unavailable",
+    "Not PDF"
+   ],
+   [
+    "醫療(事)機構因應重大院內感染群突發事件之感染控制措施指引 #1",
+    "unavailable",
+    "Not PDF"
+   ],
+   [
+    "醫療(事)機構商店街感染控制措施指引 #1",
+    "unavailable",
+    "Not PDF"
+   ]
+  ]
+ }
+]
