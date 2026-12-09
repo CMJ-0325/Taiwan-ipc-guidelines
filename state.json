@@ -41113,6 +41113,7 @@
     []
    ],
    "visualChecked": true,
+   "tableChecked": true,
    "target": "https://www.cdc.gov.tw/Uploads/9365adfb-72a7-488a-8e2a-0d2a3a8b45c9.pdf",
    "etag": "\"205619529dc2d41:0\"",
    "modified": "Tue, 12 Feb 2019 06:36:44 GMT"
@@ -91235,6 +91236,7 @@
     []
    ],
    "visualChecked": true,
+   "tableChecked": true,
    "target": "https://www.cdc.gov.tw/Uploads/files/201710/243326b9-a11f-49fd-b4c6-292c464ad536.pdf",
    "etag": "\"6c42dc82a52d31:0\"",
    "modified": "Tue, 31 Oct 2017 09:24:21 GMT"
@@ -103973,7 +103975,6 @@
     429,
     431,
     434,
-    435,
     436,
     452,
     461,
@@ -104007,7 +104008,6 @@
     508,
     509,
     511,
-    514,
     621,
     663
    ],
@@ -265652,6 +265652,7 @@
     []
    ],
    "visualChecked": true,
+   "tableChecked": true,
    "target": "https://www.cdc.gov.tw/File/Get?q=66HT6AZdVjKmPmyJ9OclbCxllsiOu9sdAJhisiQBW_91SnzEqMyjleUeUVR3byEeXWV-EIziCXiFKgHVYTfHTeGjYIZpUt8g8--7fewllWiGTyTRu_brmZ4ucen1xsVz4X5uDhwInEuBby3nj5yGGcT91XOBWlJ5kzpfxsDew7Q",
    "etag": null,
    "modified": null
