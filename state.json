@@ -520260,6 +520260,16 @@
    "sha": "04299b484eebae556683abff16db57ccaadacbfcf3e8e330318c09581fdc5547",
    "etag": null,
    "modified": null
+  },
+  "https://www.cdc.gov.tw/File/Get/iJmiml89oW7pUXlUKu_zsQ": {
+   "sha": "9bf11dd271d17ff3445b14b9280e5047d21b0daee6af49d06308df544364ad06",
+   "etag": null,
+   "modified": null
+  },
+  "https://www.cdc.gov.tw/File/Get/5FgB-EziIq2TGgNn-NR2cQ": {
+   "sha": "8fda018436b8352bf8485e40e9cf0328d83a5e48ea0b908811fd4ff35892aa90",
+   "etag": null,
+   "modified": null
   }
  }
 }
